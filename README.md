@@ -1,6 +1,6 @@
 # AF-TAD: Transformer-based Multivariate Time Series Anomaly Detection Model
 
-AF-TAD (Adaptive Fusion Transformer for Time Series Anomaly Detection) is a deep anomaly detection model based on the Transformer architecture, specifically designed for multivariate time series anomaly detection. Building upon the traditional Transformer architecture, the model introduces innovative techniques such as bottleneck structure, multi-scale feature fusion, cross-dimensional attention mechanisms, and global trend information fusion, significantly improving anomaly detection performance.
+AF-TAD (Aircraft Fuel Transformer Anomaly Detection) is a deep anomaly detection model based on the Transformer architecture, specifically designed for multivariate time series anomaly detection. Building upon the traditional Transformer architecture, the model introduces innovative techniques such as bottleneck structure, multi-scale feature fusion, cross-dimensional attention mechanisms, and global trend information fusion, significantly improving anomaly detection performance.
 
 ## Model Features
 
